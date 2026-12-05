@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
+  APP_ID: "61",
+  APP_SLUG: "gcppca",
+  APP_NAME: "Google Cloud PCA Practice Lab",
+  APP_SHORT_NAME: "GCP PCA",
+  APP_TAGLINE: "Master Google Cloud Professional Cloud Architect case studies, service trade-offs, and scenario drills offline.",
+  CATEGORY: "study",
   DEFAULT_THEME: "paper-light" as Theme,
 };

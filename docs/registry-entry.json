@@ -1,0 +1,21 @@
+{
+  "id": "61",
+  "slug": "gcppca",
+  "name": "Google Cloud PCA Practice Lab",
+  "tagline": "Master Google Cloud Professional Cloud Architect case studies, service trade-offs, and scenario drills offline.",
+  "category": "study",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://gcppca.004044.xyz",
+  "secondaryUrl": "https://gcppca.004044.xyz",
+  "related": [
+    "62",
+    "68",
+    "63"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
